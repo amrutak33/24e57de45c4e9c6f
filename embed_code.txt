@@ -1,0 +1,8 @@
+Video URL:
+https://amrutak33.github.io/player/?list=https://raw.githubusercontent.com/amrutak33/24e57de45c4e9c6f/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://amrutak33.github.io/player/?list=https://raw.githubusercontent.com/amrutak33/24e57de45c4e9c6f/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/YB0sKRMN/Toonworld4all-Haddi-Mera-Buddy-Season-06-Episode-66-02-The-show-that-dare-not-speak-its-name-576p-x2.jpg
